@@ -5,7 +5,7 @@ class Solution {
         for (String word : words) {
             for (int j = 0; j < word.length(); j++) {
                 if (i < n && word.charAt(j) == s.charAt(i)) {
-                    ++i;
+                    i++;
                 } else {
                     return false;
                 }
