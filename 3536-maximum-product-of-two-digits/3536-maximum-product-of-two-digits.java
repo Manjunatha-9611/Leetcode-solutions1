@@ -1,6 +1,6 @@
 class Solution {
     public int maxProduct(int n) {
-        int arr[] = new int[100];
+        int arr[] = new int[10];
         for(int i = 0; n != 0; i++){
             arr[i] = n % 10;
             n /= 10;
