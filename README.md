@@ -163,6 +163,7 @@
 | [0217-contains-duplicate](https://github.com/Manjunatha-9611/Leetcode-solutions1/tree/master/0217-contains-duplicate) |
 | [0950-reveal-cards-in-increasing-order](https://github.com/Manjunatha-9611/Leetcode-solutions1/tree/master/0950-reveal-cards-in-increasing-order) |
 | [0977-squares-of-a-sorted-array](https://github.com/Manjunatha-9611/Leetcode-solutions1/tree/master/0977-squares-of-a-sorted-array) |
+| [3536-maximum-product-of-two-digits](https://github.com/Manjunatha-9611/Leetcode-solutions1/tree/master/3536-maximum-product-of-two-digits) |
 ## Counting
 |  |
 | ------- |
@@ -294,4 +295,8 @@
 |  |
 | ------- |
 | [0020-valid-parentheses](https://github.com/Manjunatha-9611/Leetcode-solutions1/tree/master/0020-valid-parentheses) |
+## Math
+|  |
+| ------- |
+| [3536-maximum-product-of-two-digits](https://github.com/Manjunatha-9611/Leetcode-solutions1/tree/master/3536-maximum-product-of-two-digits) |
 <!---LeetCode Topics End-->
