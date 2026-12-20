@@ -215,6 +215,7 @@
 |  |
 | ------- |
 | [0020-valid-parentheses](https://github.com/Manjunatha-9611/Leetcode-solutions1/tree/master/0020-valid-parentheses) |
+| [0028-find-the-index-of-the-first-occurrence-in-a-string](https://github.com/Manjunatha-9611/Leetcode-solutions1/tree/master/0028-find-the-index-of-the-first-occurrence-in-a-string) |
 | [0125-valid-palindrome](https://github.com/Manjunatha-9611/Leetcode-solutions1/tree/master/0125-valid-palindrome) |
 | [0424-longest-repeating-character-replacement](https://github.com/Manjunatha-9611/Leetcode-solutions1/tree/master/0424-longest-repeating-character-replacement) |
 | [0438-find-all-anagrams-in-a-string](https://github.com/Manjunatha-9611/Leetcode-solutions1/tree/master/0438-find-all-anagrams-in-a-string) |
@@ -255,6 +256,7 @@
 | [0016-3sum-closest](https://github.com/Manjunatha-9611/Leetcode-solutions1/tree/master/0016-3sum-closest) |
 | [0019-remove-nth-node-from-end-of-list](https://github.com/Manjunatha-9611/Leetcode-solutions1/tree/master/0019-remove-nth-node-from-end-of-list) |
 | [0026-remove-duplicates-from-sorted-array](https://github.com/Manjunatha-9611/Leetcode-solutions1/tree/master/0026-remove-duplicates-from-sorted-array) |
+| [0028-find-the-index-of-the-first-occurrence-in-a-string](https://github.com/Manjunatha-9611/Leetcode-solutions1/tree/master/0028-find-the-index-of-the-first-occurrence-in-a-string) |
 | [0080-remove-duplicates-from-sorted-array-ii](https://github.com/Manjunatha-9611/Leetcode-solutions1/tree/master/0080-remove-duplicates-from-sorted-array-ii) |
 | [0125-valid-palindrome](https://github.com/Manjunatha-9611/Leetcode-solutions1/tree/master/0125-valid-palindrome) |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/Manjunatha-9611/Leetcode-solutions1/tree/master/0167-two-sum-ii-input-array-is-sorted) |
@@ -299,4 +301,20 @@
 |  |
 | ------- |
 | [3536-maximum-product-of-two-digits](https://github.com/Manjunatha-9611/Leetcode-solutions1/tree/master/3536-maximum-product-of-two-digits) |
+## String Matching
+|  |
+| ------- |
+| [0028-find-the-index-of-the-first-occurrence-in-a-string](https://github.com/Manjunatha-9611/Leetcode-solutions1/tree/master/0028-find-the-index-of-the-first-occurrence-in-a-string) |
+## Z Algorithm
+|  |
+| ------- |
+| [0028-find-the-index-of-the-first-occurrence-in-a-string](https://github.com/Manjunatha-9611/Leetcode-solutions1/tree/master/0028-find-the-index-of-the-first-occurrence-in-a-string) |
+## Knuth–Morris–Pratt Algorithm
+|  |
+| ------- |
+| [0028-find-the-index-of-the-first-occurrence-in-a-string](https://github.com/Manjunatha-9611/Leetcode-solutions1/tree/master/0028-find-the-index-of-the-first-occurrence-in-a-string) |
+## Boyer–Moore String-Search Algorithm
+|  |
+| ------- |
+| [0028-find-the-index-of-the-first-occurrence-in-a-string](https://github.com/Manjunatha-9611/Leetcode-solutions1/tree/master/0028-find-the-index-of-the-first-occurrence-in-a-string) |
 <!---LeetCode Topics End-->
