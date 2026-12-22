@@ -150,6 +150,7 @@
 | [0438-find-all-anagrams-in-a-string](https://github.com/Manjunatha-9611/Leetcode-solutions1/tree/master/0438-find-all-anagrams-in-a-string) |
 | [0496-next-greater-element-i](https://github.com/Manjunatha-9611/Leetcode-solutions1/tree/master/0496-next-greater-element-i) |
 | [0904-fruit-into-baskets](https://github.com/Manjunatha-9611/Leetcode-solutions1/tree/master/0904-fruit-into-baskets) |
+| [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/Manjunatha-9611/Leetcode-solutions1/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 ## Divide and Conquer
 |  |
 | ------- |
@@ -164,10 +165,12 @@
 | [0950-reveal-cards-in-increasing-order](https://github.com/Manjunatha-9611/Leetcode-solutions1/tree/master/0950-reveal-cards-in-increasing-order) |
 | [0977-squares-of-a-sorted-array](https://github.com/Manjunatha-9611/Leetcode-solutions1/tree/master/0977-squares-of-a-sorted-array) |
 | [3536-maximum-product-of-two-digits](https://github.com/Manjunatha-9611/Leetcode-solutions1/tree/master/3536-maximum-product-of-two-digits) |
+| [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/Manjunatha-9611/Leetcode-solutions1/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 ## Counting
 |  |
 | ------- |
 | [0169-majority-element](https://github.com/Manjunatha-9611/Leetcode-solutions1/tree/master/0169-majority-element) |
+| [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/Manjunatha-9611/Leetcode-solutions1/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 ## Boyer–Moore Majority Vote Algorithm
 |  |
 | ------- |
@@ -223,11 +226,13 @@
 | [1456-maximum-number-of-vowels-in-a-substring-of-given-length](https://github.com/Manjunatha-9611/Leetcode-solutions1/tree/master/1456-maximum-number-of-vowels-in-a-substring-of-given-length) |
 | [1768-merge-strings-alternately](https://github.com/Manjunatha-9611/Leetcode-solutions1/tree/master/1768-merge-strings-alternately) |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/Manjunatha-9611/Leetcode-solutions1/tree/master/1961-check-if-string-is-a-prefix-of-array) |
+| [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/Manjunatha-9611/Leetcode-solutions1/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 ## Greedy
 |  |
 | ------- |
 | [0011-container-with-most-water](https://github.com/Manjunatha-9611/Leetcode-solutions1/tree/master/0011-container-with-most-water) |
 | [0649-dota2-senate](https://github.com/Manjunatha-9611/Leetcode-solutions1/tree/master/0649-dota2-senate) |
+| [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/Manjunatha-9611/Leetcode-solutions1/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 ## Union-Find
 |  |
 | ------- |
