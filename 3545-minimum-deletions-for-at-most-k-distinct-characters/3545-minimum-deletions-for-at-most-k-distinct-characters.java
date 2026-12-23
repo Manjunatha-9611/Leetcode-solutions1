@@ -5,7 +5,7 @@ class Solution {
             map.put(s.charAt(i), map.getOrDefault(s.charAt(i), 0) + 1);
         }
 
-        if(map.size() < k){
+        if(map.size() <= k){
             return 0;
         }
 
